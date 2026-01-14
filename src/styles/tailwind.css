@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Background Colors */
+    --color-background: #FEFCFA; /* off-white cream */
+    --color-foreground: #2D2A26; /* warm charcoal */
+    
+    /* Surface Colors */
+    --color-card: #F5F1EB; /* warm beige */
+    --color-card-foreground: #2D2A26; /* warm charcoal */
+    --color-popover: #FFFFFF; /* white */
+    --color-popover-foreground: #2D2A26; /* warm charcoal */
+    
+    /* Muted Colors */
+    --color-muted: #E8DDD4; /* soft nude */
+    --color-muted-foreground: #6B6560; /* medium gray */
+    
+    /* Border & Input */
+    --color-border: #E8DDD4; /* soft nude */
+    --color-input: #E8DDD4; /* soft nude */
+    --color-ring: #C4A484; /* muted brown */
+    
+    /* Primary Brand Colors */
+    --color-primary: #C4A484; /* muted brown */
+    --color-primary-foreground: #FFFFFF; /* white */
+    
+    /* Secondary Colors */
+    --color-secondary: #E8DDD4; /* soft nude */
+    --color-secondary-foreground: #2D2A26; /* warm charcoal */
+    
+    /* Accent Colors */
+    --color-accent: #7B9B7D; /* sage green */
+    --color-accent-foreground: #FFFFFF; /* white */
+    
+    /* Destructive/Error */
+    --color-destructive: #B8856B; /* warm terracotta */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    --color-error: #B8856B; /* warm terracotta */
+    --color-error-foreground: #FFFFFF; /* white */
+    
+    /* Success */
+    --color-success: #8FAE8F; /* light sage */
+    --color-success-foreground: #FFFFFF; /* white */
+    
+    /* Warning */
+    --color-warning: #D4A574; /* warm sand */
+    --color-warning-foreground: #2D2A26; /* warm charcoal */
+    
+    /* Additional Semantic Colors */
+    --color-info: #7B9B7D; /* sage green */
+    --color-info-foreground: #FFFFFF; /* white */
+    
+    /* Typography */
+    --font-headline: 'Crimson Text', serif;
+    --font-body: 'Source Sans 3', sans-serif;
+    --font-accent: 'Source Code Pro', monospace;
+    
+    /* Spacing */
+    --spacing-base: 8px;
+    --spacing-section: 48px;
+    
+    /* Shadows */
+    --shadow-soft: 0 2px 8px rgba(45, 42, 38, 0.08);
+    --shadow-warm: 0 4px 16px rgba(196, 164, 132, 0.12);
+    --shadow-elevated: 0 8px 24px rgba(196, 164, 132, 0.15);
+    
+    /* Border Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-headline);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .transition-smooth {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  .transition-gentle {
+    transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
